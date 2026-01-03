@@ -1,0 +1,10 @@
+[2024-01-01 10:00:01] INFO 192.168.1.1 "GET /index.html" 200
+[2024-01-01 10:00:02] ERROR 10.0.0.5 "POST /api/login" 500 "Database connection failed"
+[2024-01-01 10:00:05] WARN 192.168.1.1 "GET /images/logo.png" 404
+[2024-01-01 10:00:10] INFO 172.16.0.20 "GET /about" 200
+[2024-01-01 10:00:15] ERROR 192.168.1.50 "POST /api/checkout" 503 "Service unavailable"
+[2024-01-01 10:00:16] INFO 10.0.0.5 "GET /dashboard" 200
+[2024-01-01 10:00:20] WARN 172.16.0.20 "GET /admin" 403 "Permission denied"
+[2024-01-01 10:00:25] INFO 192.168.1.1 "GET /contact" 200
+[2024-01-01 10:00:30] ERROR 10.0.0.5 "POST /api/upload" 413 "Payload too large"
+[2024-01-01 10:00:35] INFO 192.168.1.50 "GET /logout" 200
